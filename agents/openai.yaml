@@ -1,0 +1,4 @@
+interface:
+  display_name: "成片交付验收"
+  short_description: "只读核对视频交付规格，定位可疑黑场，生成静帧与分项复核报告"
+  default_prompt: "请用 $video-delivery-qa 检查这份成片，逐项列出规格偏差、静帧证据和还需人工复核的内容。"
